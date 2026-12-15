@@ -141,6 +141,7 @@ These notebooks replace flat pixel vectors with spatial convolutions, pooling, r
 ```text
 .
 ├── README.md
+├── requirements.txt
 ├── .gitignore
 └── notebooks/
     ├── AND_perceptron.ipynb
@@ -170,7 +171,17 @@ These notebooks replace flat pixel vectors with spatial convolutions, pooling, r
 
 ### Environment & Core Dependencies
 
-The notebooks were developed and executed with **Python 3.10** and the following core packages:
+The notebooks were developed with **Python 3.10.21**. You can recreate the exact environment from [`requirements.txt`](requirements.txt) (or install only the core libraries below):
+
+```bash
+python3.10 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+> **Note:** `requirements.txt` was exported on macOS and includes `appnope==0.1.4`. If installing on Linux or Windows, remove that line before running `pip install -r requirements.txt`.
+
+Core libraries only:
 
 ```bash
 pip install numpy pandas matplotlib seaborn scikit-learn opencv-python tqdm h5py \
