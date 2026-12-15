@@ -180,7 +180,5 @@ pip install numpy pandas matplotlib seaborn scikit-learn opencv-python tqdm h5py
 ### Dataset Path Notes
 
 - **Built-in Datasets:** `Boston.ipynb`, `MNIST_MLP.ipynb`, `MNIST_CNN.ipynb`, `MNIST_Autoencoder.ipynb`, `CIFAR-10_CNN.ipynb`, and `extras/MNIST_CNN_PyTorch_Optimized.ipynb` automatically download their datasets (`boston_housing`, `mnist`, `cifar10`) via Keras or `torchvision`.
-- **`RNN_LSTM.ipynb` & `GAN_CPU_Optimized.ipynb`:** Both notebooks currently reference absolute local paths (`/Users/ashmanraut/Ashman/Fr. CRCE/DLRL/Experiments/notebooks/datasets/...`). When running on another machine, update:
-  - `pd.read_csv(...)` in `RNN_LSTM.ipynb` to `'datasets/AirPassengers.csv'`
-  - `DATASET_DIR` and `IMAGE_PATH` in `GAN_CPU_Optimized.ipynb` to `'datasets/landscape Images'` and `'datasets/Mac.jpeg'`
+- **Relative Paths:** `RNN_LSTM.ipynb` (`datasets/AirPassengers.csv`), `GAN_CPU_Optimized.ipynb` (`datasets/landscape Images`, `datasets/Mac.jpeg`), `CIFAR-10_CNN.ipynb` (`cifar10_cnn.keras`), and `extras/MNIST_CNN_PyTorch_Optimized.ipynb` (`./data`) use paths relative to each notebook's directory (standard Jupyter working directory).
 - **Landscape Colorization Dataset:** Because `notebooks/datasets/landscape Images/` contains 14,259 files (~222 MB), it is excluded via `.gitignore`. Place paired `color/` and `gray/` subdirectories inside `notebooks/datasets/landscape Images/` before re-running `GAN_CPU_Optimized.ipynb`.
